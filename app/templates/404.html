@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+
+{% block contenido %}
+<section class="seccion">
+    <h1>{{ mensaje|default('La página solicitada no existe en el panel de administración.') }}</h1>
+    <a class="boton" href="{{ url_for('listado') }}">Volver al listado</a>
+</section>
+{% endblock %}

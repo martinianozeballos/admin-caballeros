@@ -1,0 +1,275 @@
+/* CSS simple: Flexbox y medidas en píxeles, sin frameworks. */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0px;
+    background: #f2f2f2;
+    color: #222222;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.cabecera {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 24px;
+    background: #1b2a41;
+    color: #ffffff;
+}
+
+.cabecera h1 {
+    margin: 0px;
+    font-size: 20px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.formulario-logout {
+    margin: 0px;
+}
+
+/* Pantalla de ingreso: tarjeta centrada con Flexbox y medidas en píxeles. */
+.cuerpo-login {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.login-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 420px;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+}
+
+.login-card h1 {
+    margin: 0px;
+    font-size: 20px;
+}
+
+.login-card h2 {
+    margin: 0px 0px 12px;
+    font-size: 16px;
+}
+
+.seccion {
+    max-width: 1200px;
+    margin: 24px auto;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+}
+
+.fila-superior,
+.botones {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #1b2a41;
+    color: #ffffff;
+    border: 0px;
+    border-radius: 4px;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.boton-secundario {
+    background: #777777;
+}
+
+.boton-pequeno {
+    display: inline-block;
+    width: 100%;
+    padding: 5px 4px;
+    font-size: 12px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.boton-peligro {
+    background: #a3262e;
+}
+
+/* Botones apilados: así ninguno se sale de la celda de la tabla. */
+.acciones {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    width: 100%;
+}
+
+.acciones form {
+    width: 100%;
+    margin: 0px;
+}
+
+.imagen-actual {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-size: 13px;
+}
+
+.mensajes {
+    max-width: 1200px;
+    margin: 16px auto 0px;
+}
+
+.mensaje {
+    padding: 10px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.mensaje.ok {
+    background: #d8f0dc;
+    color: #1a5c2a;
+}
+
+.mensaje.error {
+    background: #f8d7da;
+    color: #7a1c22;
+}
+
+.contenedor-tabla {
+    overflow-x: auto;
+}
+
+.tabla {
+    width: 100%;
+    min-width: 1500px;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+/* Anchos fijos para que ni la descripción ni los botones desplace columnas. */
+.tabla th:nth-child(1) { width: 130px; }   /* Imagen */
+.tabla th:nth-child(8) { width: 300px; }   /* Descripción */
+.tabla th:nth-child(13) { width: 130px; }  /* Acciones */
+
+.tabla th,
+.tabla td {
+    padding: 8px;
+    border: 1px solid #dddddd;
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.tabla th {
+    background: #e9eef5;
+}
+
+.miniatura {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.descripcion {
+    width: 300px;
+    max-width: 300px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.vacio {
+    padding: 16px;
+    background: #e9eef5;
+    font-size: 14px;
+}
+
+.errores {
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    background: #f8d7da;
+    color: #7a1c22;
+    border-radius: 4px;
+}
+
+.errores ul {
+    margin: 8px 0px;
+    padding-left: 20px;
+}
+
+.aviso {
+    font-size: 13px;
+    font-style: italic;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 640px;
+}
+
+.formulario label {
+    margin-top: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.formulario input[type="text"],
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.formulario textarea {
+    resize: vertical;
+}
+
+.fila-campos {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+}
+
+.fila-campos > div {
+    flex: 1;
+}

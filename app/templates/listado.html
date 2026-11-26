@@ -1,0 +1,71 @@
+{% extends 'base.html' %}
+
+{% block contenido %}
+<section class="seccion">
+    <div class="fila-superior">
+        <h2>Listado de personajes</h2>
+        <a class="boton" href="{{ url_for('nuevo_personaje') }}">Nuevo personaje</a>
+    </div>
+
+    {% if personajes %}
+        <div class="contenedor-tabla">
+            <table class="tabla">
+                <thead>
+                    <tr>
+                        <th>Imagen</th>
+                        <th>Nombre</th>
+                        <th>Técnicas principales</th>
+                        <th>Edad</th>
+                        <th>Altura</th>
+                        <th>Peso</th>
+                        <th>Género</th>
+                        <th>Descripción</th>
+                        <th>Categoría</th>
+                        <th>Afiliación</th>
+                        <th>Lugar de nacimiento</th>
+                        <th>Constelaciones</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for personaje in personajes %}
+                        <tr>
+                            <td>
+                                <img class="miniatura"
+                                     src="{{ url_for('imagenes', nombre=personaje.imagen) }}"
+                                     alt="Imagen de {{ personaje.nombre }}">
+                            </td>
+                            <td>{{ personaje.nombre }}</td>
+                            <td>{{ personaje.tecnicas_principales }}</td>
+                            <td>{{ personaje.edad }}</td>
+                            <td>{{ personaje.altura }}</td>
+                            <td>{{ personaje.peso }}</td>
+                            <td>{{ personaje.genero }}</td>
+                            {# Solo en el panel: mostramos un resumen breve de la descripción. #}
+                            <td class="descripcion">{{ personaje.descripcion|truncate(length=140, killwords=True, end='…') }}</td>
+                            <td>{{ personaje.categoria }}</td>
+                            <td>{{ personaje.afiliacion }}</td>
+                            <td>{{ personaje.lugar_nacimiento }}</td>
+                            <td>{{ personaje.constelaciones }}</td>
+                            <td>
+                                <div class="acciones">
+                                    <a class="boton boton-pequeno"
+                                       href="{{ url_for('editar_personaje', id_personaje=personaje.id) }}">Editar</a>
+                                    {# Eliminar es POST: nunca se dispara con un simple enlace. #}
+                                    <form method="post"
+                                          action="{{ url_for('eliminar_personaje', id_personaje=personaje.id) }}"
+                                          onsubmit="return confirm('¿Eliminar este personaje?');">
+                                        <button class="boton boton-pequeno boton-peligro" type="submit">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    {% else %}
+        <p class="vacio">No hay personajes cargados todavía.</p>
+    {% endif %}
+</section>
+{% endblock %}
