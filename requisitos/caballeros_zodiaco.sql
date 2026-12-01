@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 26-11-2026 a las 18:49:12
+-- Tiempo de generación: 01-12-2026 a las 18:43:01
 -- Versión del servidor: 10.4.32-MariaDB
 -- Versión de PHP: 8.2.12
 
@@ -20,6 +20,8 @@ SET time_zone = "+00:00";
 --
 -- Base de datos: `caballeros_zodiaco`
 --
+CREATE DATABASE IF NOT EXISTS `caballeros_zodiaco` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+USE `caballeros_zodiaco`;
 
 -- --------------------------------------------------------
 
@@ -109,7 +111,31 @@ INSERT INTO `personajes` (`id`, `nombre`, `tecnicas_principales`, `edad`, `altur
 (20, 'Aiolos', 'Atomic Thunderbolt', 14, 1.87, 85, 'Masculino', 'Aiolos (アイオロス, Aiorosu) fue el Gold Saint de Sagitario que salvó a la bebé Athena de ser asesinada por Saga, sacrificando su vida por la diosa.fue el Santo de Oro de Sagitario y uno de los guerreros más nobles y valientes del Santuario. Es el hermano mayor de Aiolia de Leo y se destacó por su profunda lealtad hacia Atenea y su inquebrantable sentido de la justicia. Descubrió los planes de Saga de Géminis para asesinar a la pequeña diosa y decidió protegerla, arriesgando su propia vida para salvarla. Antes de morir, confió a Atenea al cuidado de Mitsumasa Kido, dejando como legado su armadura dorada. A pesar de su muerte, su espíritu continúa guiando y ayudando a los Santos de Bronce en momentos decisivos. Su valentía y sacrificio lo convierten en un símbolo de honor, esperanza y protección dentro de Saint Seiya.', 'aiolos.jpg', 1, 1, 'Grecia', 'Sagitario'),
 (21, 'Shura', 'Excalibur, Jumping Stone', 23, 1.86, 83, 'Masculino', 'Shura (シュラ, Shura) es el Gold Saint de Capricornio. Posee la espada sagrada Excalibur alojada en sus extremidades y se considera el caballero más fiel a Athena.es el Santo de Oro de Capricornio y uno de los doce guardianes de las Doce Casas del Zodiaco. Se caracteriza por su disciplina, orgullo y extraordinaria habilidad en el combate cuerpo a cuerpo. Es conocido por poseer la legendaria espada sagrada Excalibur, alojada en sus brazos y piernas, capaz de cortar prácticamente cualquier cosa. Se considera uno de los guerreros más fieles a Atenea, aunque inicialmente apoyó las órdenes del Patriarca sin conocer toda la verdad. Durante la batalla de las Doce Casas se enfrenta a Shiryu de Dragón en un combate extremadamente intenso. Antes de morir, reconoce el verdadero valor de su adversario y le entrega su armadura para protegerlo. Su sacrificio demuestra que, detrás de su carácter severo, también posee un profundo sentido del honor y la justicia.', 'shura.jpg', 1, 1, 'España', 'Capricornio'),
 (22, 'Camus', 'Aurora Execution, Diamond Dust, Freezing Coffin', 20, 1.84, 76, 'Masculino', 'Camus (カミュ, Kamyu) es el Gold Saint de Acuario y maestro de Hyōga. Mantiene una actitud fría e impasible para dominar el cero absoluto.es el Santo de Oro de Acuario y uno de los doce guardianes de las Doce Casas del Zodiaco. Se caracteriza por su personalidad fría, seria y disciplinada, manteniendo siempre el control de sus emociones durante los combates. Es el maestro de Hyoga de Cisne, a quien enseñó los secretos del hielo y el dominio del Cosmo. Su poder le permite alcanzar temperaturas extremadamente bajas, acercándose al legendario Cero Absoluto. Entre sus técnicas más conocidas se encuentran el Polvo de Diamantes (Diamond Dust) y la Ejecución Aurora (Aurora Execution). Durante la batalla de las Doce Casas se enfrenta a su propio discípulo para poner a prueba su determinación y habilidades. Su filosofía representa la importancia de la disciplina, el sacrificio y el dominio absoluto de las emociones.', 'camus.jpg', 1, 1, 'Francia', 'Acuario'),
-(23, 'Aphrodite', 'Royal Demon Rose, Piranhan Rose, Bloody Rose', 22, 1.83, 72, 'Masculino', 'Aphrodite (アフロディーテ, Afurodīte) es el Gold Saint de Piscis. Un guerrero de extraordinaria belleza que combate mediante rosas impregnadas de veneno.es el Santo de Oro de Piscis y uno de los doce guardianes de las Doce Casas del Zodiaco. Se caracteriza por su extraordinaria belleza, elegancia y personalidad orgullosa, considerando que la belleza representa una de las formas más elevadas del poder. Es un guerrero peligroso que utiliza diferentes tipos de rosas como armas para derrotar a sus adversarios. Entre sus técnicas más conocidas se encuentran las Rosas Diabólicas Reales (Royal Demon Rose), las Rosas Piraña (Piranhan Rose) y las Rosas Sangrientas (Bloody Rose). Durante la batalla de las Doce Casas se enfrenta a Shun de Andrómeda, demostrando su gran habilidad y dominio de las técnicas florales. Su estilo de combate combina belleza, precisión y letalidad. Es considerado uno de los Santos de Oro más particulares y peligrosos del Santuario.', 'afrodita.jpg', 1, 1, 'Suecia', 'Piscis');
+(23, 'Aphrodite', 'Royal Demon Rose, Piranhan Rose, Bloody Rose', 22, 1.83, 72, 'Masculino', 'Aphrodite (アフロディーテ, Afurodīte) es el Gold Saint de Piscis. Un guerrero de extraordinaria belleza que combate mediante rosas impregnadas de veneno.es el Santo de Oro de Piscis y uno de los doce guardianes de las Doce Casas del Zodiaco. Se caracteriza por su extraordinaria belleza, elegancia y personalidad orgullosa, considerando que la belleza representa una de las formas más elevadas del poder. Es un guerrero peligroso que utiliza diferentes tipos de rosas como armas para derrotar a sus adversarios. Entre sus técnicas más conocidas se encuentran las Rosas Diabólicas Reales (Royal Demon Rose), las Rosas Piraña (Piranhan Rose) y las Rosas Sangrientas (Bloody Rose). Durante la batalla de las Doce Casas se enfrenta a Shun de Andrómeda, demostrando su gran habilidad y dominio de las técnicas florales. Su estilo de combate combina belleza, precisión y letalidad. Es considerado uno de los Santos de Oro más particulares y peligrosos del Santuario.', 'afrodita.jpg', 1, 1, 'Suecia', 'Piscis'),
+(24, 'Hyoga', 'Polvo de diamantes', 14, 1.73, 60, 'Masculino', 'es uno de los cinco Santos de Bronce protagonistas del manga y anime Saint Seiya (Los Caballeros del Zodiaco), creado por Masami Kurumada. Destaca por dominar ataques basados en el frío y el hielo, así como por su vínculo emocional con su madre fallecida y su evolución como heredero espiritual de la Armadura de Oro de Acuario', 'f907928d7d974042b60a1e0b450ae5dd.jpg', 3, 1, 'Rusia', 'Cisne'),
+(26, 'Athena', 'misopethamenos', 13, 1.55, 44, 'femenino', '**Athena** (Saori Kido en la era moderna) es la diosa protectora de la Tierra y de la justicia en **Los Caballeros del Zodiaco** (*Saint Seiya*). A diferencia de otros dioses que gobiernan mediante el temor o el poder absoluto, ella lucha guiada por la compasión, el amor a la humanidad y la defensa de los más débiles. Reencarna en cada época crítica para enfrentar amenazas divinas y es custodiada por los ochenta y ocho Caballeros que visten armaduras sagradas. Aunque suele mostrarse serena, empática y dispuesta al sacrificio personal, posee un cosmos inmenso capaz de despertar el potencial oculto de sus guerreros. Su presencia inspira lealtad inquebrantable en Seiya y sus compañeros, convirtiéndola en el símbolo moral y espiritual de toda la serie.', '2e2421f592324bde80f9a248b46225dd.jpg', 7, 1, 'grecia', 'athena'),
+(27, 'thanatos', 'terrible providencia', 16, 1.92, 88, 'masculino', '**Thanatos** (Tánatos) es el dios de la muerte en **Los Caballeros del Zodiaco** (*Saint Seiya*) y uno de los guerreros más poderosos al servicio de **Hades**. Hermano gemelo de **Hypnos**, luce como un joven de porte aristocrático con cabello y ojos plateados, una estrella de cinco puntas en la frente y una imponente armadura oscura de alas negras. A diferencia de la serenidad de su hermano, Thanatos es arrogante, impulsivo y cruel, y siente un profundo desprecio por los humanos, a quienes considera seres insignificantes. Como personificación de la muerte, posee un cosmos abrumador capaz de acabar con una vida a distancia con solo pensarlo. Durante la saga de los **Campos Elíseos**, destruye con facilidad las armaduras doradas y acorrala a los Caballeros de Bronce mediante su técnica *Terrible Providence*, hasta que finalmente es derrotado por Seiya tras despertar su Armadura Divina.', '697861fc9b544c179d69edaf482d92f5.jpg', 7, 3, 'grecia', 'dios de la muerte'),
+(28, 'hypnos', 'sueño eterno', 16, 1.92, 88, 'masculino', '**Hypnos** es el dios del sueño en **Los Caballeros del Zodiaco** (*Saint Seiya*) y, junto a su hermano gemelo **Thanatos**, uno de los consejeros más fieles y poderosos de **Hades**. Posee la apariencia de un joven elegante de cabello y ojos dorados, con una estrella hueca de seis puntas en la frente y una sofisticada armadura oscura de tonos violáceos y alados. A diferencia de la impulsividad de Thanatos, Hypnos es sereno, calculador, prudente y observador, aunque comparte el mismo desprecio hacia los mortales y el orgullo propio de una deidad. Su cosmos le permite inducir a sus enemigos en un sueño profundo del que difícilmente despiertan, destacando por su técnica *Eternal Drowsiness* (*Somnolencia Eterna*). Durante la batalla en los **Campos Elíseos**, intenta detener el avance de los Caballeros de Bronce con frialdad estratégica hasta ser derrotado por Shiryu y Hyoga tras alcanzar sus Armaduras Divinas.', '22130342df094d049799c177db18d82e.jpg', 7, 3, 'grecia', 'dios del sueño');
+
+-- --------------------------------------------------------
+
+--
+-- Estructura de tabla para la tabla `usuarios`
+--
+
+CREATE TABLE `usuarios` (
+  `id` int(11) NOT NULL,
+  `nombre` varchar(50) NOT NULL,
+  `email` varchar(50) NOT NULL,
+  `pass` varchar(250) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Volcado de datos para la tabla `usuarios`
+--
+
+INSERT INTO `usuarios` (`id`, `nombre`, `email`, `pass`) VALUES
+(2, 'admin', 'admin@correo.com', '32768:8:1$8jCYORFFlHQtzQsA$4d702c4af4abe2cd68f513daa6a07fb9bbc130f246ea58e2ca3f4153a24b814c41604f599bd94c016e7e54e02404a54f5f35d7b92421e8dc0718697f490e7327');
 
 --
 -- Índices para tablas volcadas
@@ -136,6 +162,12 @@ ALTER TABLE `personajes`
   ADD KEY `fk_afilia` (`afiliacion_id`);
 
 --
+-- Indices de la tabla `usuarios`
+--
+ALTER TABLE `usuarios`
+  ADD PRIMARY KEY (`id`);
+
+--
 -- AUTO_INCREMENT de las tablas volcadas
 --
 
@@ -155,7 +187,13 @@ ALTER TABLE `categoria`
 -- AUTO_INCREMENT de la tabla `personajes`
 --
 ALTER TABLE `personajes`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=24;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=29;
+
+--
+-- AUTO_INCREMENT de la tabla `usuarios`
+--
+ALTER TABLE `usuarios`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
 -- Restricciones para tablas volcadas
